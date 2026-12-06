@@ -14,7 +14,6 @@ You can download the package for your system here:
 - [debian_x86_64](https://psvitadev.github.io/psv-pacman/debian_x86_64/psvitadev.tar.gz)
 - [fedora_x86_64](https://psvitadev.github.io/psv-pacman/fedora_x86_64/psvitadev.tar.gz)
 - [macos_arm64](https://psvitadev.github.io/psv-pacman/macos_arm64/psvitadev.tar.gz)
-- [macos_x86_64](https://psvitadev.github.io/psv-pacman/macos_x86_64/psvitadev.tar.gz)
 - [ubuntu_aarch64](https://psvitadev.github.io/psv-pacman/ubuntu_aarch64/psvitadev.tar.gz)
 - [ubuntu_x86_64](https://psvitadev.github.io/psv-pacman/ubuntu_x86_64/psvitadev.tar.gz)
 
