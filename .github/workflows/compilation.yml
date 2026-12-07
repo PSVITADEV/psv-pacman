@@ -166,3 +166,9 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+      - name: Dispatch Docker build
+        uses: peter-evans/repository-dispatch@v4
+        with:
+          token: ${{ secrets.DOCKER_DISPATCH_TOKEN }}
+          repository: ${{ github.repository_owner }}/psv-docker
+          event-type: run_build
