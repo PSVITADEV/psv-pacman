@@ -1,6 +1,6 @@
 pkgname=psv-pacman
 pkgver=7.1.0
-pkgrel=2
+pkgrel=3
 pkgdesc="The package manager for the PSVITADEV SDK."
 arch=(
   "alpine_x86_64"
@@ -25,7 +25,7 @@ source=(
   "pacman-${pkgver}-psv-strip.patch"
   "pacman-${pkgver}-rootless.patch"
   "pacman-${pkgver}-add-asroot-option.patch"
-  "pacman-${pkgver}-repoadd-macos-fix.patch"
+  "pacman-${pkgver}-macos-fix.patch"
   "get-arch"
   "psv-makepkg"
   "psv-pacman"
@@ -50,7 +50,7 @@ prepare() {
   patch -p1 < "../pacman-${pkgver}-psv-strip.patch"
   patch -p1 < "../pacman-${pkgver}-rootless.patch"
   patch -p1 < "../pacman-${pkgver}-add-asroot-option.patch"
-  patch -p1 < "../pacman-${pkgver}-repoadd-macos-fix.patch"
+  patch -p1 < "../pacman-${pkgver}-macos-fix.patch"
 
   ## Fix some lines in the scripts which have hardcoded paths
   find ./ -type f -name "*.in" -exec sed -i -e "s#LIBRARY=\${LIBRARY:-'@libmakepkgdir@'}#LIBRARY=\${LIBRARY:-\"\${PSVITADEV}/share/makepkg\"}#g" {} \;
