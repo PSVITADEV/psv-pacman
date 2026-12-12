@@ -1,6 +1,6 @@
 pkgname=psv-pacman
 pkgver=7.1.0
-pkgrel=3
+pkgrel=4
 pkgdesc="The package manager for the PSVITADEV SDK."
 arch=(
   "alpine_x86_64"
